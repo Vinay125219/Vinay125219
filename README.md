@@ -1,10 +1,9 @@
-# GitHub Profile README
 
 <div align="center">
 
 # 👋 Hi, I'm M Vinay Sagar
 
-### Software Engineer | Flutter • Android/iOS • Qt/QML • C++ • Python
+### Software Engineer building mobile, desktop and web applications. Interested in solving real-world problems, product engineering and open source.
 
 Building production-oriented **mobile, desktop, web and AI-assisted applications** with a focus on clean architecture, maintainability and practical user experiences.
 
